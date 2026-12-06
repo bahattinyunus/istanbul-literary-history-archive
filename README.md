@@ -1102,3 +1102,7 @@ Yeni bir deneme, alıntı veya şiir eklediğinizde veritabanını güncellemek 
 *Mühürlendi.* 🏛️✨
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
