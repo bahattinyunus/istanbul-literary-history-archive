@@ -4,9 +4,6 @@
 
 # 🌉 Words of Istanbul (İstanbul'un Sözleri)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### *v6.0-RESURRECTION — Şehir Külliyatı, Büyük Alıntılar Hazinesi, Şiir Antolojisi ve Psikocoğrafi Keşif Motoru*
 
 [![Version](https://img.shields.io/badge/VERSION-v6.0--RESURRECTION-1a1a2e?style=for-the-badge)](./)
